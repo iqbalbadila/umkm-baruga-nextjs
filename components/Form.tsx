@@ -1,6 +1,7 @@
 'use client';
 
 import { useFormStatus } from 'react-dom';
+import { Spinner } from '@/components/Loader';
 import type { ActionState } from '@/lib/types';
 
 export function SubmitButton({ children, pending: label, className = '' }: { children: React.ReactNode; pending?: string; className?: string }) {
@@ -9,9 +10,16 @@ export function SubmitButton({ children, pending: label, className = '' }: { chi
     <button
       type="submit"
       disabled={pending}
-      className={`rounded-2xl bg-emerald-600 px-6 py-3 text-sm font-black text-white shadow-sm transition hover:bg-emerald-700 disabled:cursor-not-allowed disabled:opacity-60 ${className}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-600 px-6 py-3 text-sm font-black text-white shadow-sm transition hover:bg-emerald-700 disabled:cursor-not-allowed disabled:opacity-60 ${className}`}
     >
-      {pending ? (label ?? 'Menyimpan…') : children}
+      {pending ? (
+        <>
+          <Spinner className="h-4 w-4" />
+          <span>{label ?? 'Tunggu sebentar…'}</span>
+        </>
+      ) : (
+        children
+      )}
     </button>
   );
 }
