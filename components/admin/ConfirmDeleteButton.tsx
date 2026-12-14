@@ -14,7 +14,7 @@ function DeleteBtn({ label }: { label: string }) {
       {pending ? (
         <>
           <Spinner className="h-3.5 w-3.5" />
-          <span>Tunggu sebentar…</span>
+          <span>orang sabar di sayang tuhan…</span>
         </>
       ) : (
         label

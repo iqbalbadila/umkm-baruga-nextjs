@@ -15,7 +15,7 @@ export function SubmitButton({ children, pending: label, className = '' }: { chi
       {pending ? (
         <>
           <Spinner className="h-4 w-4" />
-          <span>{label ?? 'Tunggu sebentar…'}</span>
+          <span>{label ?? orang sabar di sayang tuhan…'}</span>
         </>
       ) : (
         children

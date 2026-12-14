@@ -17,7 +17,7 @@ export function Spinner({ className = 'h-4 w-4' }: { className?: string }) {
   );
 }
 
-export function Loader({ text = 'Tunggu sebentar…', className = '' }: { text?: string; className?: string }) {
+export function Loader({ text = 'orang sabar di sayang tuhan…', className = '' }: { text?: string; className?: string }) {
   return (
     <div
       role="status"

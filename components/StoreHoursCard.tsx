@@ -18,7 +18,7 @@ function ToggleButton({ isOpen }: { isOpen: boolean }) {
       {pending ? (
         <>
           <Spinner className="h-4 w-4" />
-          <span>Tunggu sebentar…</span>
+          <span>orang sabar di sayang tuhan…</span>
         </>
       ) : isOpen ? (
         'Tutup toko sekarang'
